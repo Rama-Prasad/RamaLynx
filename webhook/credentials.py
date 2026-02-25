@@ -1,0 +1,12 @@
+# MODE
+MODE = "PAPER"   # PAPER or REAL
+
+# SYMBOL
+SYMBOL = "SOLUSD"   # Delta India format
+
+# API KEYS
+DELTA_API_KEY = "LvgheHxx2k56zF6ogxlltqEmb1YAno"
+DELTA_API_SECRET = "SZOA6KDdgDZ2BS4N9rScsgha74M7aNPbD13zPPtiSwlBY2aYKoo4h4qLopXP"
+
+# FIXED QTY (Paper Mode)
+FIXED_QTY = 100
